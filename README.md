@@ -2,7 +2,7 @@
 
 網站：**https://zionw.github.io/touchdesigner-tutorial/**
 
-> **本站內容由 AI 生成，可能會有錯誤。使用前請查證官方文件，並在 TouchDesigner 裡實際測試。**
+> **本頁面內容皆為 AI 生成，內容尚未確認完畢。使用前請查證官方文件，並在 TouchDesigner 裡實際測試。**
 
 繁體中文的 TouchDesigner 教學網頁，用實際軟體截圖說明每個步驟，附可下載的範例檔。
 
