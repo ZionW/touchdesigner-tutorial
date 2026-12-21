@@ -1,0 +1,33 @@
+# TouchDesigner 創作教學
+
+網站：**https://zionw.github.io/touchdesigner-tutorial/**
+
+> **本站內容由 AI 生成，可能會有錯誤。使用前請查證官方文件，並在 TouchDesigner 裡實際測試。**
+
+繁體中文的 TouchDesigner 教學網頁，用實際軟體截圖說明每個步驟，附可下載的範例檔。
+
+- [基礎](https://zionw.github.io/touchdesigner-tutorial/#basics)：介面、快捷鍵與參數
+- [光雕設定](https://zionw.github.io/touchdesigner-tutorial/#mapping)：Corner Pin 對位與 kantanMapper
+- [粒子系統](https://zionw.github.io/touchdesigner-tutorial/#particles)：用 POP 製作 8000 顆粒子
+- [動態海報](https://zionw.github.io/touchdesigner-tutorial/#poster)：會流動的 4:5 海報
+- [互動](https://zionw.github.io/touchdesigner-tutorial/#interaction)：滑鼠、攝影機、Arduino 與 ESP32
+- [節點圖鑑](https://zionw.github.io/touchdesigner-tutorial/#nodes)：655 種節點的用途、參數與預設值，可搜尋
+- [AI 與 MCP](https://zionw.github.io/touchdesigner-tutorial/#mcp)：安裝 TouchDesigner MCP，用 AI 操作軟體
+- [範例檔](https://zionw.github.io/touchdesigner-tutorial/#files)：六個 `.tox`，也可以從 [`downloads/`](downloads) 取得
+
+## 測試環境
+
+- 截圖與範例檔來自 macOS 的 TouchDesigner 2025.32820 與 2025.33550（Non-Commercial）。範例檔需要 2025 版以上。
+- 投影機輸出、即時攝影機、實體 Arduino 與 ESP32 開發板，以及 Windows 都沒有實測。
+
+## 在自己的電腦開啟
+
+```
+python3 -m http.server 8000
+```
+
+再用瀏覽器打開 http://localhost:8000/ 。
+
+## 版權
+
+非官方教學。TouchDesigner 的軟體介面、圖示與內建素材的著作權屬 Derivative，不隨本倉庫授權。[touchdesigner-mcp](https://github.com/8beeeaaat/touchdesigner-mcp) 由 8beeeaaat 開發，採 MIT 授權。
