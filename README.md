@@ -2,6 +2,8 @@
 
 網站：**https://zionw.github.io/touchdesigner-tutorial/**
 
+語言：[中文](https://zionw.github.io/touchdesigner-tutorial/)｜[English](https://zionw.github.io/touchdesigner-tutorial/en.html)｜[日本語](https://zionw.github.io/touchdesigner-tutorial/ja.html)｜[한국어](https://zionw.github.io/touchdesigner-tutorial/ko.html)（譯文由 AI 產生，未經母語人士校對）
+
 > **本頁面內容皆為 AI 生成，內容尚未確認完畢。使用前請查證官方文件，並在 TouchDesigner 裡實際測試。**
 
 繁體中文的 TouchDesigner 教學網頁，用實際軟體截圖說明每個步驟，附可下載的範例檔。
