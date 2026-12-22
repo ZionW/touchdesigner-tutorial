@@ -12,7 +12,7 @@
 - [動態海報](https://zionw.github.io/touchdesigner-tutorial/#poster)：會流動的 4:5 海報
 - [互動](https://zionw.github.io/touchdesigner-tutorial/#interaction)：滑鼠、攝影機、Arduino 與 ESP32
 - [音像](https://zionw.github.io/touchdesigner-tutorial/#av)：分析聲音、Ableton Link、TDAbleton、MIDI 與 OSC
-- [節點圖鑑](https://zionw.github.io/touchdesigner-tutorial/#nodes)：655 種節點的用途、參數與預設值，可搜尋。127 個常用節點附詳細說明，全部參數都有中文對照
+- [節點圖鑑](https://zionw.github.io/touchdesigner-tutorial/#nodes)：655 種節點的用途、參數與預設值，可搜尋。127 個常用節點附詳細說明，全部參數都有中文對照。87 個節點附 TouchDesigner 實際算出的結果圖，另有 7 個常見組合配方（殘影、音樂跳動、感測器去抖動、綠幕去背、Instancing、粒子、發光標題），各附結果與節點網路截圖
 - [AI 與 MCP](https://zionw.github.io/touchdesigner-tutorial/#mcp)：安裝 TouchDesigner MCP，用 AI 操作軟體
 - [範例檔](https://zionw.github.io/touchdesigner-tutorial/#files)：七個 `.tox`，也可以從 [`downloads/`](downloads) 取得
 
